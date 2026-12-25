@@ -101,8 +101,8 @@
         <h3>Eagle Scout project</h3><p>I led a volunteer team in constructing a storage facility with a concrete foundation, coordinating fundraising, materials, planning, and construction.</p>
         <div class="community-stats"><div><strong>39</strong><span>Volunteers</span></div><div><strong>586.5</strong><span>Team service hours</span></div><div><strong>$3,640</strong><span>Raised</span></div><div><strong>120 ft²</strong><span>Facility built</span></div></div>
         <div class="eagle-gallery">
-          <figure><a href="eagle-project-finished.webp" target="_blank" rel="noopener" aria-label="Open full photo of the completed storage shed"><img src="eagle-project-finished.webp" alt="Completed blue storage shed with white trim, two windows, double doors and a shingled roof" width="1073" height="827" loading="lazy" decoding="async"></a><figcaption>Completed shed</figcaption></figure>
-          <figure><a href="eagle-project-construction.webp" target="_blank" rel="noopener" aria-label="Open full photo of the shed under construction"><img src="eagle-project-construction.webp" alt="Blue shed walls and wooden roof framing under construction on the concrete foundation" width="1200" height="900" loading="lazy" decoding="async"></a><figcaption>During construction</figcaption></figure>
+          <figure><a href="eagle-project-finished.webp" data-lightbox aria-haspopup="dialog" aria-label="Enlarge photo of the completed storage shed"><img src="eagle-project-finished.webp" alt="Completed blue storage shed with white trim, two windows, double doors and a shingled roof" width="1073" height="827" loading="lazy" decoding="async"></a><figcaption>Completed shed</figcaption></figure>
+          <figure><a href="eagle-project-construction.webp" data-lightbox aria-haspopup="dialog" aria-label="Enlarge photo of the shed under construction"><img src="eagle-project-construction.webp" alt="Blue shed walls and wooden roof framing under construction on the concrete foundation" width="1200" height="900" loading="lazy" decoding="async"></a><figcaption>During construction</figcaption></figure>
         </div>
         <p class="community-footer">Aug 2023 – Aug 2024</p>
       </aside>
@@ -115,6 +115,12 @@
 </main>
 <footer><div class="wrap footer-content"><a class="wordmark" href="#top">Yusuf Aldimassi</a><div><a href="https://github.com/yusufa-08" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/yusuf-aldimassi" target="_blank" rel="noopener">LinkedIn</a><a href="#top">Back to top</a></div></div></footer>
 <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><div class="dialog-heading"><span class="eyebrow" id="dialog-kicker"></span><button class="close-dialog icon-close" aria-label="Close project details">×</button></div><h2 id="dialog-title"></h2><p id="dialog-summary" class="dialog-summary"></p><div id="dialog-body"></div><div class="dialog-actions"><button class="btn secondary close-dialog">Close</button><a class="btn primary" id="dialog-link" href="#" target="_blank" rel="noopener" hidden></a></div></div></dialog>
+<dialog id="photo-dialog" aria-labelledby="photo-caption">
+  <div class="photo-dialog-inner">
+    <div class="photo-dialog-heading"><h2 id="photo-caption"></h2><button class="icon-close photo-close" type="button" aria-label="Close photo" autofocus>×</button></div>
+    <img id="photo-expanded" alt="">
+  </div>
+</dialog>
 <script src="script.js" defer></script>
 </body>
 </html>

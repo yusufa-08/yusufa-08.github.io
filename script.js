@@ -21,3 +21,21 @@ dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialo
 document.querySelector('#copy-email')?.addEventListener('click',async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText('yusufaldimassi@berkeley.edu');status.textContent='Copied!'}catch(e){status.textContent='Select the email address above to copy it.'}});
 
 document.querySelector('#print-resume')?.addEventListener('click',()=>window.print());
+
+// Open project photographs in an accessible native modal; direct links still work without JavaScript.
+const photoDialog=document.querySelector('#photo-dialog');
+if(photoDialog&&typeof photoDialog.showModal==='function'){
+ const expandedPhoto=photoDialog.querySelector('#photo-expanded'),photoCaption=photoDialog.querySelector('#photo-caption');
+ let photoTrigger=null;
+ document.querySelectorAll('[data-lightbox]').forEach(link=>link.addEventListener('click',event=>{
+  if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  const thumbnail=link.querySelector('img');if(!thumbnail)return;
+  event.preventDefault();photoTrigger=link;
+  expandedPhoto.src=link.href;expandedPhoto.alt=thumbnail.alt;
+  photoCaption.textContent=link.closest('figure')?.querySelector('figcaption')?.textContent||thumbnail.alt;
+  photoDialog.showModal();
+ }));
+ photoDialog.querySelector('.photo-close').addEventListener('click',()=>photoDialog.close());
+ photoDialog.addEventListener('click',event=>{if(event.target===photoDialog)photoDialog.close()});
+ photoDialog.addEventListener('close',()=>{expandedPhoto.removeAttribute('src');photoTrigger?.focus({preventScroll:true});photoTrigger=null});
+}
