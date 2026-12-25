@@ -75,3 +75,16 @@ body{line-height:1.65}
 .project-visual{padding-top:38px}.project-visual .visual-label{position:absolute;top:15px;left:24px}
 @media(max-width:760px){.project-visual{padding-top:34px}.project-visual .visual-label{top:12px;left:19px}}
 @media(max-width:380px){.project-visual .visual-label{left:13px}}
+
+/* Actual Animator recording, shown with native playback controls. */
+.animator-demo{display:block;width:100%;max-width:410px;height:100%;min-height:0;max-height:210px;object-fit:contain;background:#0c0b14;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+@media(max-width:760px){.animator-demo{max-height:195px}}
+
+/* Eagle Scout project: actual project photos with an accessible full-size view. */
+.eagle-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.eagle-gallery figure{margin:0;min-width:0}
+.eagle-gallery a{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.eagle-gallery a:hover{border-color:var(--accent)}
+.eagle-gallery a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.eagle-gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.eagle-gallery figcaption{font-size:.79rem;color:var(--muted);margin-top:7px;line-height:1.45}
