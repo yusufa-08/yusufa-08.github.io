@@ -8,7 +8,7 @@
   <meta property="og:title" content="Yusuf Aldimassi — Personal Website">
   <meta property="og:description" content="Selected software engineering, data science, and applied AI projects.">
   <title>Yusuf Aldimassi — Personal Website</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261225-erate">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('ya-theme-v3')||'dark'}catch(e){}</script>
 </head>
@@ -42,22 +42,35 @@
         <div class="project-meta"><span class="topic">Full-stack engineering</span><span class="project-status">Current work</span></div>
         <h3>erate.fyi</h3>
         <p class="project-name">Questivity · Software development</p>
-        <p>E-Rate funding information is spread across public datasets, forms, and deadlines. At erate.fyi, I work on tools that let users find relevant records, connect information across sources, and keep track of deadlines.</p>
-        <p>My contributions include a calendar with authenticated ICS feeds, data APIs for cross-dataset filtering, search improvements, and an AI agent that connects natural-language questions to structured data.</p>
-        <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Gemini API</li></ul>
+        <p>E-Rate consultants need to keep track of filing deadlines and find relevant records across public funding data. At erate.fyi, I build tools to make that work easier.</p>
+        <p>I shipped a full-stack deadline calendar with subscriptions for Google Calendar, Outlook, and Apple Calendar, along with manufacturer search, SPIN-based provider matching, and multi-year disbursement filters.</p>
+        <p><strong class="feature-in-progress">In progress:</strong> Scoping a natural-language AI agent for E-Rate funding questions.</p>
+        <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>React</li><li>PostgreSQL</li></ul>
         <div class="feature-actions"><button class="details-link" data-project="erate">Project details</button><a class="external-link" href="https://erate.fyi" target="_blank" rel="noopener">Visit erate.fyi</a></div>
       </div>
-      <div class="feature-visual">
-        <div class="visual-caption"><span>From question to answer</span><span>Architecture illustration</span></div>
-        <div class="architecture">
-          <div class="query-message"><span>Natural language</span><p>Find the funding records relevant to my search.</p></div>
-          <div class="down-connector" aria-hidden="true"></div>
-          <div class="architecture-branches"><div><span>Agent</span><b>Typed tools</b><div class="code-bars"><i></i><i></i><i></i></div></div><div><span>Data</span><b>Validated SQL</b><div class="code-bars"><i></i><i></i><i></i></div></div></div>
-          <div class="down-connector" aria-hidden="true"></div>
-          <div class="answer-message"><span class="answer-check" aria-hidden="true">✓</span><div><b>Structured results</b><span>Filter, match, and stream relevant records.</span></div></div>
+      <figure class="feature-visual calendar-visual">
+        <figcaption class="visual-caption"><span>Deadline calendar</span><span>Illustration · sample dates</span></figcaption>
+        <div class="calendar-preview">
+          <div class="calendar-toolbar"><strong>January 2027</strong><span>Month view</span></div>
+          <table class="calendar-grid" aria-label="Illustrative January calendar with fictional filing and personal deadlines">
+            <thead><tr><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th><th scope="col">Sun</th></tr></thead>
+            <tbody>
+            <tr><td class="calendar-empty"></td><td class="calendar-empty"></td><td class="calendar-empty"></td><td class="calendar-empty"></td><td><span>1</span></td><td><span>2</span></td><td><span>3</span></td></tr>
+            <tr><td><span>4</span></td><td><span>5</span></td><td aria-label="January 6, example filing deadline"><span>6</span><div class="calendar-markers" aria-hidden="true"><i class="calendar-dot filing"></i></div></td><td><span>7</span></td><td><span>8</span></td><td><span>9</span></td><td><span>10</span></td></tr>
+            <tr><td><span>11</span></td><td><span>12</span></td><td><span>13</span></td><td aria-label="January 14, example personal deadline"><span>14</span><div class="calendar-markers" aria-hidden="true"><i class="calendar-dot personal"></i></div></td><td><span>15</span></td><td><span>16</span></td><td><span>17</span></td></tr>
+            <tr><td><span>18</span></td><td><span>19</span></td><td class="calendar-selected" aria-label="January 20, example filing deadline and example personal deadline"><span>20</span><div class="calendar-markers" aria-hidden="true"><i class="calendar-dot filing"></i><i class="calendar-dot personal"></i></div></td><td><span>21</span></td><td><span>22</span></td><td><span>23</span></td><td><span>24</span></td></tr>
+            <tr><td><span>25</span></td><td><span>26</span></td><td aria-label="January 27, example personal deadline"><span>27</span><div class="calendar-markers" aria-hidden="true"><i class="calendar-dot personal"></i></div></td><td><span>28</span></td><td><span>29</span></td><td><span>30</span></td><td><span>31</span></td></tr>
+            </tbody>
+          </table>
+          <div class="calendar-legend"><span><i class="calendar-dot filing" aria-hidden="true"></i> Filing dates</span><span><i class="calendar-dot personal" aria-hidden="true"></i> Personal deadlines</span></div>
+          <div class="calendar-day-detail">
+            <div class="calendar-detail-heading"><strong>January 20</strong><span>2 example deadlines</span></div>
+            <div class="calendar-event"><i class="calendar-dot filing" aria-hidden="true"></i><span>Filing deadline</span></div>
+            <div class="calendar-event"><i class="calendar-dot personal" aria-hidden="true"></i><span>Personal deadline</span></div>
+          </div>
         </div>
-        <div class="feature-stat"><strong>166K+</strong><span>USAC records the agent is being developed to analyze.</span></div>
-      </div>
+        <p class="calendar-caption">Month and list views, day-level details, and calendar subscriptions.</p>
+      </figure>
     </article>
     <div class="more-heading"><h3>More projects</h3><div class="filters" aria-label="Filter additional projects"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="engineering" aria-pressed="false">Engineering</button><button class="filter" data-filter="ai" aria-pressed="false">AI / ML</button></div></div>
     <div class="project-grid">
@@ -83,7 +96,7 @@
     <div class="wrap">
       <div class="section-heading"><h2>Experience</h2><p>Software development, product development, and customer-facing work.</p></div>
       <div class="experience-list">
-        <article><div class="experience-title"><h3>Questivity / erate.fyi</h3><p>Software Developer</p></div><div class="experience-body"><p>Full-stack development for a platform that provides access to public E-Rate funding data, with work spanning backend APIs, search, calendar integrations, and an AI agent.</p><div class="experience-detail">Calendar integrations · Data APIs · Natural-language agent</div></div><time>Nov 2026 – present</time></article>
+        <article><div class="experience-title"><h3>Questivity / erate.fyi</h3><p>Software Developer</p></div><div class="experience-body"><p>Shipped deadline management, calendar subscriptions, and search improvements for an E-Rate funding platform. Currently scoping a natural-language data agent.</p><div class="experience-detail">Full-stack development · Calendar APIs · Search and filtering</div></div><time>Nov 2026 – present</time></article>
         <article><div class="experience-title"><h3>Innowi × MTC Berkeley</h3><p>AI Project Team Member</p></div><div class="experience-body"><p>Leading development of the Attention Feed as part of a team building tools for restaurant operations.</p><div class="experience-detail">AI agents · Team development · Product thinking</div></div><time>Oct 2026 – present</time></article>
         <article><div class="experience-title"><h3>Fetchi</h3><p>Co-Founder, Product & Customer Development</p></div><div class="experience-body"><p>Part of a four-person founding team building a voice-first AI assistant. Focused on customer discovery, translating user needs into product requirements, and beta recruitment.</p></div><time>Jul – Oct 2026</time></article>
         <article><div class="experience-title"><h3>Vim & Vigor</h3><p>Lead Sales Associate</p></div><div class="experience-body"><p>Worked directly with customers, managed outreach through HubSpot, and developed experience in sales and customer communication.</p></div><time>May – Aug 2026</time></article>
@@ -121,6 +134,6 @@
     <img id="photo-expanded" alt="">
   </div>
 </dialog>
-<script src="script.js" defer></script>
+<script src="script.js?v=20261225-erate" defer></script>
 </body>
 </html>
