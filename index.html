@@ -1,84 +1,116 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Yusuf Aldimassi — UC Berkeley Data Science student and software developer. Explore selected engineering, AI, and community projects.">
-<meta name="theme-color" content="#101715">
-<meta property="og:title" content="Yusuf Aldimassi | Software Developer">
-<meta property="og:description" content="Building useful software at the intersection of engineering, data, and people.">
-<title>Yusuf Aldimassi | Portfolio</title>
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem('ya-theme')||'dark'}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yusuf Aldimassi is a UC Berkeley Data Science student and software developer building tools for real-world problems.">
+  <meta name="theme-color" content="#171a20">
+  <meta property="og:title" content="Yusuf Aldimassi — Personal Website">
+  <meta property="og:description" content="Selected software engineering, data science, and applied AI projects.">
+  <title>Yusuf Aldimassi — Personal Website</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('ya-theme-v3')||'dark'}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
-<div class="nav-wrap">
-<a class="wordmark" href="#top" aria-label="Yusuf Aldimassi home">YA<span>.</span></a>
-<nav id="nav" aria-label="Main navigation">
-<a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
-</nav>
-<div class="header-actions"><button class="theme-toggle" id="theme" aria-label="Switch to light mode" title="Change color theme"><span class="theme-symbol" aria-hidden="true">◐</span></button><a class="nav-resume" href="resume.html">Résumé</a><button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open navigation" id="menu"><span></span><span></span></button></div>
-</div>
+  <div class="nav-wrap">
+    <a class="wordmark" href="#top" aria-label="Yusuf Aldimassi home"><span class="wordmark-name">Yusuf Aldimassi</span></a>
+    <nav id="nav" aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><button id="theme" class="theme-toggle" aria-label="Switch to light mode" title="Change color theme"><span aria-hidden="true">◐</span></button><a class="nav-resume" href="resume.html">Resume</a><button class="menu-toggle" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button></div>
+  </div>
 </header>
 <main id="main">
-<section class="hero wrap" id="top">
-<div class="hero-copy">
-<p class="eyebrow"><span class="accent-line"></span> UC BERKELEY · DATA SCIENCE</p>
-<h1>Hi, I'm Yusuf<br><span>Aldimassi.</span></h1>
-<p class="hero-lead">I build software that turns complex problems into useful tools.</p>
-<p class="intro">I'm a Data Science student and software developer interested in full-stack engineering, applied AI, and building products that make information more accessible.</p>
-<div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn secondary" href="resume.html">View résumé</a></div>
-<div class="socials"><a href="https://github.com/yusufa-08" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/yusuf-aldimassi" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:yusufaldimassi@berkeley.edu">Email</a></div>
-</div>
-<aside class="hero-art" aria-label="Current software engineering work at erate.fyi">
-<div class="art-top"><span class="art-brand"><i></i> DATA WORKFLOW</span><span>ENGINEERING / DATA / AI</span></div>
-<div class="art-main"><p class="art-kicker">CURRENTLY BUILDING</p><h2>Making public<br>data useful.</h2>
-<div class="data-visual" aria-label="Conceptual flow from USAC records through validated queries and an AI agent to answers">
-<div class="data-node"><span>01 / SOURCE</span><strong>166K+</strong><small>USAC records</small><div class="mini-rows"><i></i><i></i><i></i></div></div>
-<div class="connector"><span></span><i></i></div>
-<div class="data-node center-node"><span>02 / PROCESS</span><strong>SQL + AI</strong><small>Validated queries</small><div class="mini-code"><i></i><i></i><i></i></div></div>
-<div class="connector"><span></span><i></i></div>
-<div class="output-node"><span>03 / OUTPUT</span><strong>Answers</strong><small>Streaming responses</small></div>
-</div>
-<div class="art-bottom"><span><b></b> Questivity · erate.fyi</span><span>Conceptual architecture</span></div></div>
-</aside>
-</section>
-<div class="focus-bar"><div class="wrap focus-inner"><span>What I work on</span><span>Full-stack systems</span><span>Data engineering</span><span>Applied AI</span><span>Community technology</span></div></div>
-<section id="work" class="section wrap">
-<div class="section-heading"><div><p class="eyebrow"><span class="accent-line"></span> SELECTED WORK</p><h2>Projects & engineering</h2></div><p>From production software contributions to experiments with language models and machine learning.</p></div>
-<div class="filters" aria-label="Filter selected work"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="engineering" aria-pressed="false">Engineering</button><button class="filter" data-filter="ai" aria-pressed="false">AI / ML</button><button class="filter" data-filter="community" aria-pressed="false">Community</button></div>
-<div class="project-grid">
-<article class="project featured" data-category="engineering ai">
-<div class="project-visual main-visual"><div class="visual-header"><div class="visual-dots"><i></i><i></i><i></i></div><span>erate.fyi · concept diagram</span></div>
-<div class="flow-visual"><div class="flow-input"><span>Natural language</span><strong>Which funding records match my criteria?</strong></div><div class="flow-wire"></div><div class="flow-stage"><div><span>FUNCTION CALLING</span><b>Typed tools</b></div><div><span>DATABASE</span><b>PostgreSQL</b></div></div><div class="flow-wire"></div><div class="flow-result"><i></i><span>Filter · match · paginate · stream</span></div></div></div>
-<div class="project-content"><div class="project-meta"><span class="project-type">SOFTWARE DEVELOPMENT</span><span class="status">Current</span></div><h3>erate.fyi</h3><p>Engineering an AI agent and data tools to make federal E-Rate funding records easier to query and navigate.</p><ul class="tags"><li>Next.js</li><li>Gemini API</li><li>PostgreSQL</li><li>TypeScript</li></ul><button class="details-link" data-project="erate">Explore project <span aria-hidden="true">+</span></button></div>
-</article>
-<article class="project" data-category="engineering ai"><div class="project-visual attention-visual"><div class="visual-header"><span>Attention Feed · concept</span><span>Daily priorities</span></div><div class="priority-list"><div><span class="p-index">1</span><span>Operational priority</span><span class="priority-dot"></span></div><div><span class="p-index">2</span><span>Operational priority</span><span class="priority-dot"></span></div><div><span class="p-index">3</span><span>Operational priority</span><span class="priority-dot"></span></div></div><div class="ask-bar">Ask a follow-up question<span>···</span></div></div><div class="project-content"><div class="project-meta"><span class="project-type">AI PRODUCT</span><span class="status">Current</span></div><h3>Innowi × MTC Berkeley</h3><p>Leading development of an agent-powered Attention Feed for restaurant owners, designed to surface three daily operational priorities.</p><ul class="tags"><li>AI agents</li><li>Product development</li></ul><button class="details-link" data-project="innowi">Explore project <span>+</span></button></div></article>
-<article class="project" data-category="engineering ai community"><div class="project-visual chatbot-visual"><div class="visual-header"><span>Community info · concept</span><span>Live data</span></div><div class="chat-window"><div class="chat-bubble user">What services are available?</div><div class="chat-bubble bot"><i></i><div><span>Community data</span><div class="chat-lines"><i></i><i></i><i></i></div></div></div><div class="chat-source"><span>Google Sheets</span><b>→</b><span>Flask + Gemini</span></div></div></div><div class="project-content"><div class="project-meta"><span class="project-type">INDEPENDENT PROJECT</span><span class="status">In progress</span></div><h3>Mosque Community Info Chatbot</h3><p>A Flask chatbot combining live Google Sheets information and Gemini to answer open-ended community questions.</p><ul class="tags"><li>Python</li><li>Flask</li><li>Gemini API</li><li>Google Sheets API</li></ul><button class="details-link" data-project="chatbot">Explore project <span>+</span></button></div></article>
-<article class="project" data-category="ai"><div class="project-visual churn-visual"><div class="visual-header"><span>Churn prediction · pipeline</span><span>10,000 records</span></div><div class="pipeline"><div><span>DATA</span><b>Preprocess</b><div class="pipeline-bars"><i></i><i></i><i></i><i></i></div></div><div><span>FEATURES</span><b>Engineer</b><div class="pipeline-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div><span>MODEL</span><b>Train & tune</b><div class="pipeline-dots"><i></i><i></i><i></i></div></div></div><div class="pipeline-caption">Classification workflow, not model performance</div></div><div class="project-content"><div class="project-meta"><span class="project-type">MACHINE LEARNING</span><span>Mar 2026</span></div><h3>Customer Churn Prediction</h3><p>Built an end-to-end classification pipeline using 10,000 customer records, including feature engineering, training, and tuning.</p><ul class="tags"><li>Python</li><li>PyTorch</li><li>Pandas</li><li>NumPy</li></ul><button class="details-link" data-project="churn">Explore project <span>+</span></button></div></article>
-<article class="project" data-category="engineering"><div class="project-visual animator-visual"><div class="visual-header"><span>Animator · illustrative rendering</span><button class="motion-toggle" id="animation-toggle" aria-pressed="false">Pause</button></div><div class="animation-stage"><div class="stage-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="stage-ball"></div><div class="stage-ball ball-two"></div></div><div class="pipeline-caption">Original illustration of animation concepts</div></div><div class="project-content"><div class="project-meta"><span class="project-type">COURSE PROJECT</span><span>Fall 2026</span></div><h3>Animator</h3><p>Explored language interpretation and functional programming through a UC Berkeley CS 61A animation project.</p><ul class="tags"><li>Gleam</li><li>Interpreters</li><li>Functional programming</li></ul><button class="details-link" data-project="animator">Explore project <span>+</span></button></div></article>
-</div>
-<p class="visual-note">Project visuals are illustrative diagrams, not screenshots of production applications.</p>
-</section>
-<section class="section band" id="experience"><div class="wrap"><div class="section-heading"><div><p class="eyebrow"><span class="accent-line"></span> EXPERIENCE</p><h2>Where I've contributed</h2></div><p>Engineering, collaborative product development, and work directly with customers.</p></div>
-<div class="timeline">
-<article><div><p class="timeline-date">Nov 2026 – Present</p><h3>Software Developer</h3><p class="organization">Questivity · erate.fyi</p></div><div><p>Developing a Gemini-powered natural-language agent for 166K+ USAC records. Built deadline calendar integrations, APIs for cross-dataset filtering, and enhanced funding searches.</p><a href="https://erate.fyi" target="_blank" rel="noopener">erate.fyi</a></div></article>
-<article><div><p class="timeline-date">Oct 2026 – Present</p><h3>AI Project Team Member</h3><p class="organization">Innowi × MTC Berkeley</p></div><p>Leading development of a conversational Attention Feed designed to help restaurant owners identify daily operational priorities and follow up on them.</p></article>
-<article><div><p class="timeline-date">Jul – Oct 2026</p><h3>Co-Founder, Product & Customer Development</h3><p class="organization">Fetchi</p></div><p>Co-founded a voice-first AI assistant startup with a four-person founding team; established customer development and translated user needs into product requirements and beta recruitment strategy.</p></article>
-<article><div><p class="timeline-date">May – Aug 2026</p><h3>Lead Sales Associate</h3><p class="organization">Vim & Vigor</p></div><p>Managed sales outreach using HubSpot CRM and closed 36 memberships. Achieved a 45% call connection rate compared with a 16% club average.</p></article>
-</div></div></section>
-<section class="section wrap" id="about"><div class="section-heading"><div><p class="eyebrow"><span class="accent-line"></span> ABOUT ME</p><h2>Curious by nature.<br>Practical by choice.</h2></div><p>My path to technology is rooted in learning, building, and serving the people around me.</p></div>
-<div class="about-grid"><div class="about-copy"><p>I'm Yusuf, a Data Science student at UC Berkeley. Before coming to Cal, I completed degrees at West Valley College and studied mathematics, programming, and machine learning.</p><p>I'm especially interested in systems that make complex data easier to use. I like working across the stack, connecting backend engineering, thoughtful interfaces, and real-world user needs.</p><p>Outside of technical work, my experience as an Eagle Scout taught me to lead teams, plan larger projects, and follow through on commitments.</p>
-<div class="education"><h3>Education</h3><div><span class="school-mark">CAL</span><div><strong>University of California, Berkeley</strong><p>B.A. Data Science · Expected May 2029</p></div></div><div><span class="school-mark">WV</span><div><strong>West Valley College</strong><p>A.S. Data Science; A.A. Liberal Arts: Science and Math</p></div></div></div></div>
-<div class="community-card"><p class="eyebrow">COMMUNITY LEADERSHIP</p><h3>Building beyond code.</h3><p>Led an Eagle Scout service project to construct a storage facility with a concrete foundation.</p><div class="stats"><div><strong>39</strong><span>Volunteers</span></div><div><strong>586.5</strong><span>Team service hours</span></div><div><strong>$3,640</strong><span>Funds raised</span></div><div><strong>120 ft²</strong><span>Storage facility</span></div></div><div class="community-foot">Eagle Scout Project Lead · 2023–2024</div></div></div>
-<div class="skills-block"><h3>Technical toolkit</h3><div class="skill-groups"><div><h4>Languages</h4><p>Python · TypeScript · JavaScript · SQL · Gleam · HTML/CSS</p></div><div><h4>Engineering</h4><p>Next.js · React · Tailwind CSS · Flask · PostgreSQL · REST APIs · Git</p></div><div><h4>AI & data projects</h4><p>Gemini API · Google Sheets API · Pandas · NumPy · Matplotlib</p></div></div></div>
-</section>
-<section class="contact-section" id="contact"><div class="wrap contact-grid"><div><p class="eyebrow"><span class="accent-line"></span> GET IN TOUCH</p><h2>Let's build something worthwhile.</h2><p>I'm interested in software engineering, data science, and research opportunities. I'd love to connect.</p></div><div class="contact-actions"><a class="btn primary" href="mailto:yusufaldimassi@berkeley.edu">Email me</a><a class="btn secondary" href="resume.html">View résumé</a><a class="contact-email" href="mailto:yusufaldimassi@berkeley.edu">yusufaldimassi@berkeley.edu</a><button class="text-button" id="copy-email">Copy email</button><span id="copy-status" role="status" aria-live="polite"></span></div></div></section>
+  <section class="hero wrap" id="top">
+    <div class="hero-copy">
+      <h1>Yusuf Aldimassi</h1>
+      <p class="hero-lead">Data Science at UC Berkeley.<br>Software development at erate.fyi.</p>
+      <p class="intro">I'm interested in full-stack systems, data engineering, and applied AI. My current work focuses on making complex public datasets easier to search, analyze, and use through software.</p>
+      <div class="actions"><a class="btn primary" href="#work">View projects</a><a class="btn secondary" href="resume.html">View resume</a></div>
+      <div class="socials"><a href="https://github.com/yusufa-08" target="_blank" rel="noopener">GitHub</a><span></span><a href="https://linkedin.com/in/yusuf-aldimassi" target="_blank" rel="noopener">LinkedIn</a><span></span><a href="mailto:yusufaldimassi@berkeley.edu">Email me</a></div>
+    </div>
+    <figure class="hero-figure">
+      <div class="hero-image"><img src="berkeley-illustration.webp" alt="Editorial illustration of Berkeley's Campanile, leafy campus, and a student's laptop and notebook" width="960" height="1200"></div>
+      <figcaption><strong>UC Berkeley</strong><span>Campus illustration</span></figcaption>
+    </figure>
+  </section>
+  <section class="section wrap" id="work">
+    <div class="section-heading"><h2>Selected projects</h2><p>Software engineering, applied AI, and data science projects from work, personal projects, and coursework.</p></div>
+    <article class="feature-project">
+      <div class="feature-copy">
+        <div class="project-meta"><span class="topic">Full-stack engineering</span><span class="project-status">Current work</span></div>
+        <h3>erate.fyi</h3>
+        <p class="project-name">Questivity · Software development</p>
+        <p>E-Rate funding information is spread across public datasets, forms, and deadlines. At erate.fyi, I work on tools that let users find relevant records, connect information across sources, and keep track of deadlines.</p>
+        <p>My contributions include a calendar with authenticated ICS feeds, data APIs for cross-dataset filtering, search improvements, and an AI agent that connects natural-language questions to structured data.</p>
+        <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Gemini API</li></ul>
+        <div class="feature-actions"><button class="details-link" data-project="erate">Project details</button><a class="external-link" href="https://erate.fyi" target="_blank" rel="noopener">Visit erate.fyi</a></div>
+      </div>
+      <div class="feature-visual">
+        <div class="visual-caption"><span>From question to answer</span><span>Architecture illustration</span></div>
+        <div class="architecture">
+          <div class="query-message"><span>Natural language</span><p>Find the funding records relevant to my search.</p></div>
+          <div class="down-connector" aria-hidden="true"></div>
+          <div class="architecture-branches"><div><span>Agent</span><b>Typed tools</b><div class="code-bars"><i></i><i></i><i></i></div></div><div><span>Data</span><b>Validated SQL</b><div class="code-bars"><i></i><i></i><i></i></div></div></div>
+          <div class="down-connector" aria-hidden="true"></div>
+          <div class="answer-message"><span class="answer-check" aria-hidden="true">✓</span><div><b>Structured results</b><span>Filter, match, and stream relevant records.</span></div></div>
+        </div>
+        <div class="feature-stat"><strong>166K+</strong><span>USAC records the agent is being developed to analyze.</span></div>
+      </div>
+    </article>
+    <div class="more-heading"><h3>More projects</h3><div class="filters" aria-label="Filter additional projects"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="engineering" aria-pressed="false">Engineering</button><button class="filter" data-filter="ai" aria-pressed="false">AI / ML</button></div></div>
+    <div class="project-grid">
+      <article class="project" data-category="engineering ai">
+        <div class="project-visual attention-visual"><div class="visual-label">Product concept</div><div class="attention-card"><div class="visual-title">Today's priorities</div><div class="priority-list"><div><i></i><span>Priority 1</span><span class="list-line"></span></div><div><i></i><span>Priority 2</span><span class="list-line"></span></div><div><i></i><span>Priority 3</span><span class="list-line"></span></div></div><div class="ask-bar">Ask a follow-up question</div></div></div>
+        <div class="project-content"><div class="project-meta"><span class="topic">AI product development</span><span class="project-status">Current</span></div><h3>Attention Feed</h3><p class="project-name">Innowi × MTC Berkeley</p><p>I'm leading development of an agent-powered feed designed to surface three daily operational priorities for restaurant owners and support conversational follow-up actions.</p><ul class="tags"><li>AI agents</li><li>Product development</li></ul><button class="details-link" data-project="innowi">Project details</button></div>
+      </article>
+      <article class="project" data-category="engineering ai">
+        <div class="project-visual chatbot-visual"><div class="visual-label">Conversation concept</div><div class="conversation"><div class="chat-bubble user">Where can I find community information?</div><div class="chat-bubble bot"><span class="chat-symbol">✳</span><div><strong>Community assistant</strong><div class="chat-lines"><i></i><i></i><i></i></div></div></div><div class="source-chip">Google Sheets + Gemini</div></div></div>
+        <div class="project-content"><div class="project-meta"><span class="topic">Personal project</span><span class="project-status">In progress</span></div><h3>Mosque Community Chatbot</h3><p>I'm building a Flask chatbot that connects community information in Google Sheets with Gemini, allowing users to ask open-ended questions about available information.</p><ul class="tags"><li>Python</li><li>Flask</li><li>Google Sheets API</li></ul><button class="details-link" data-project="chatbot">Project details</button></div>
+      </article>
+      <article class="project" data-category="ai">
+        <div class="project-visual churn-visual"><div class="visual-label">ML workflow illustration</div><div class="pipeline"><div><div class="pipeline-bars"><i></i><i></i><i></i><i></i></div><b>Prepare data</b></div><span class="pipeline-connector"></span><div><div class="pipeline-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div><b>Engineer features</b></div><span class="pipeline-connector"></span><div><div class="pipeline-dots"><i></i><i></i><i></i></div><b>Train & tune</b></div></div><div class="pipeline-caption">10,000 customer records</div></div>
+        <div class="project-content"><div class="project-meta"><span class="topic">Machine learning</span><span>2026</span></div><h3>Customer Churn Prediction</h3><p>An end-to-end machine learning project using 10,000 customer records. I worked with data preprocessing, feature engineering, model training, and hyperparameter tuning.</p><ul class="tags"><li>Python</li><li>PyTorch</li><li>Pandas</li></ul><button class="details-link" data-project="churn">Project details</button></div>
+      </article>
+      <article class="project" data-category="engineering">
+        <div class="project-visual animator-visual"><div class="visual-label">Original motion illustration</div><div class="animation-stage"><div class="stage-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="stage-ball"></div><div class="stage-ball ball-two"></div></div><button class="motion-toggle" id="animation-toggle" aria-pressed="false">Pause animation</button></div>
+        <div class="project-content"><div class="project-meta"><span class="topic">Course project</span><span>CS 61A</span></div><h3>Animator</h3><p>A CS 61A course project in Gleam exploring functional programming, expression evaluation, and how interpreted instructions can produce animations.</p><ul class="tags"><li>Gleam</li><li>Interpreters</li><li>Functional programming</li></ul><button class="details-link" data-project="animator">Project details</button></div>
+      </article>
+    </div>
+  </section>
+  <section class="section experience-section" id="experience">
+    <div class="wrap">
+      <div class="section-heading"><h2>Experience</h2><p>Software development, product development, and customer-facing work.</p></div>
+      <div class="experience-list">
+        <article><div class="experience-title"><h3>Questivity / erate.fyi</h3><p>Software Developer</p></div><div class="experience-body"><p>Full-stack development for a platform that provides access to public E-Rate funding data, with work spanning backend APIs, search, calendar integrations, and an AI agent.</p><div class="experience-detail">Calendar integrations · Data APIs · Natural-language agent</div></div><time>Nov 2026 – present</time></article>
+        <article><div class="experience-title"><h3>Innowi × MTC Berkeley</h3><p>AI Project Team Member</p></div><div class="experience-body"><p>Leading development of the Attention Feed as part of a team building tools for restaurant operations.</p><div class="experience-detail">AI agents · Team development · Product thinking</div></div><time>Oct 2026 – present</time></article>
+        <article><div class="experience-title"><h3>Fetchi</h3><p>Co-Founder, Product & Customer Development</p></div><div class="experience-body"><p>Part of a four-person founding team building a voice-first AI assistant. Focused on customer discovery, translating user needs into product requirements, and beta recruitment.</p></div><time>Jul – Oct 2026</time></article>
+        <article><div class="experience-title"><h3>Vim & Vigor</h3><p>Lead Sales Associate</p></div><div class="experience-body"><p>Worked directly with customers, managed outreach through HubSpot, and developed experience in sales and customer communication.</p></div><time>May – Aug 2026</time></article>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap" id="about">
+    <div class="section-heading"><h2>About</h2></div>
+    <div class="about-grid">
+      <div class="about-copy"><p>I'm from the Bay Area and currently study Data Science at UC Berkeley. Before starting at Berkeley, I completed degrees at West Valley College, where I studied mathematics, programming, and machine learning.</p><p>My interests span software engineering and applied data science, particularly the infrastructure behind applications that work with real-world data.</p><p>Outside of engineering, I've been involved in community service and leadership through Scouting. My Eagle Scout project gave me experience coordinating volunteers, fundraising, and managing a construction project from planning to completion.</p>
+        <div class="education"><h3>Education</h3><div><div class="school-mark">Cal</div><div><strong>University of California, Berkeley</strong><p>B.A. Data Science · Expected May 2029</p></div></div><div><div class="school-mark">WV</div><div><strong>West Valley College</strong><p>A.S. Data Science · A.A. Liberal Arts: Science and Math</p></div></div></div>
+      </div>
+      <aside class="community-card">
+        <div class="community-top"><span>Community service</span></div>
+        <h3>Eagle Scout project</h3><p>I led a volunteer team in constructing a storage facility with a concrete foundation, coordinating fundraising, materials, planning, and construction.</p>
+        <div class="community-stats"><div><strong>39</strong><span>Volunteers</span></div><div><strong>586.5</strong><span>Team service hours</span></div><div><strong>$3,640</strong><span>Raised</span></div><div><strong>120 ft²</strong><span>Facility built</span></div></div>
+        <p class="community-footer">Aug 2023 – Aug 2024</p>
+      </aside>
+    </div>
+    <div class="toolkit"><h3>Technical skills</h3><div class="toolkit-row"><div><span>Programming</span><p>Python · TypeScript · JavaScript · SQL · Gleam</p></div><div><span>Building software</span><p>Next.js · React · Flask · PostgreSQL · Git</p></div><div><span>AI & data</span><p>Gemini API · Pandas · NumPy · Matplotlib</p></div></div></div>
+  </section>
+  <section class="contact-section" id="contact">
+    <div class="wrap contact-grid"><div><h2>Contact</h2><p>I'm interested in software engineering, data science, and research opportunities. Contact me by email or connect on LinkedIn.</p></div><div class="contact-actions"><a class="btn primary" href="mailto:yusufaldimassi@berkeley.edu">Email me</a><a class="btn secondary" href="resume.html">View resume</a><a class="contact-email" href="mailto:yusufaldimassi@berkeley.edu">yusufaldimassi@berkeley.edu</a><button class="text-button" id="copy-email">Copy email</button><span role="status" id="copy-status" aria-live="polite"></span></div></div>
+  </section>
 </main>
-<footer><div class="wrap footer-content"><a class="wordmark" href="#top">YA<span>.</span></a><p>Yusuf Aldimassi · Berkeley, CA</p><div><a href="https://github.com/yusufa-08" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/yusuf-aldimassi" target="_blank" rel="noopener">LinkedIn</a><a href="#top">Back to top</a></div></div></footer>
-<dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><div class="dialog-heading"><span class="eyebrow" id="dialog-kicker"></span><button class="close-dialog" aria-label="Close project details">×</button></div><h2 id="dialog-title"></h2><p id="dialog-summary" class="dialog-summary"></p><div id="dialog-body"></div><div class="dialog-actions"><button class="btn secondary close-dialog">Close</button><a class="btn primary" id="dialog-link" href="#" target="_blank" rel="noopener" hidden></a></div></div></dialog>
+<footer><div class="wrap footer-content"><a class="wordmark" href="#top">Yusuf Aldimassi</a><div><a href="https://github.com/yusufa-08" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/yusuf-aldimassi" target="_blank" rel="noopener">LinkedIn</a><a href="#top">Back to top</a></div></div></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><div class="dialog-heading"><span class="eyebrow" id="dialog-kicker"></span><button class="close-dialog icon-close" aria-label="Close project details">×</button></div><h2 id="dialog-title"></h2><p id="dialog-summary" class="dialog-summary"></p><div id="dialog-body"></div><div class="dialog-actions"><button class="btn secondary close-dialog">Close</button><a class="btn primary" id="dialog-link" href="#" target="_blank" rel="noopener" hidden></a></div></div></dialog>
 <script src="script.js" defer></script>
-</body></html>
+</body>
+</html>
