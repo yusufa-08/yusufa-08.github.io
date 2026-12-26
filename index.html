@@ -8,7 +8,7 @@
   <meta property="og:title" content="Yusuf Aldimassi — Personal Website">
   <meta property="og:description" content="Selected software engineering, data science, and applied AI projects.">
   <title>Yusuf Aldimassi — Personal Website</title>
-  <link rel="stylesheet" href="styles.css?v=20261225-erate">
+  <link rel="stylesheet" href="styles.css?v=20261225-wvma">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('ya-theme-v3')||'dark'}catch(e){}</script>
 </head>
@@ -74,14 +74,27 @@
     </article>
     <div class="more-heading"><h3>More projects</h3><div class="filters" aria-label="Filter additional projects"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="engineering" aria-pressed="false">Engineering</button><button class="filter" data-filter="ai" aria-pressed="false">AI / ML</button></div></div>
     <div class="project-grid">
+      <article class="project" id="wvma-chatbot" data-category="engineering ai">
+        <div class="project-visual chatbot-visual">
+          <div class="visual-label">App screenshots · local demo</div>
+          <div class="chatbot-gallery">
+            <figure><a href="wvma-chatbot-welcome.jpg" data-lightbox aria-haspopup="dialog" aria-label="Enlarge the WVMA chatbot welcome screen"><img src="wvma-chatbot-welcome.jpg" alt="WVMA chatbot welcome screen with suggested questions about prayer times, Jumu'ah, events, and campuses" width="840" height="700" loading="lazy" decoding="async"></a><figcaption>Welcome screen</figcaption></figure>
+            <figure><a href="wvma-chatbot-demo.jpg" data-lightbox aria-haspopup="dialog" aria-label="Enlarge the WVMA chatbot sample answer"><img src="wvma-chatbot-demo.jpg" alt="Chatbot response to a Cupertino campus question, with a map link and an explicit fallback-data notice" width="840" height="700" loading="lazy" decoding="async"></a><figcaption>Fallback response</figcaption></figure>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-meta"><span class="topic">Independent personal project</span><span class="project-status">Dec. 2026</span></div>
+          <h3>WVMA Community Chatbot</h3>
+          <p>A retrieval-augmented AI assistant for the West Valley Muslim Association community. It combines public mosque information, custom BM25 ranking, and server-validated Gemini citations with context-aware routing and reliable fallbacks.</p>
+          <ul class="tags"><li>Python</li><li>Flask</li><li>Gemini API</li><li>Redis</li><li>RAG</li></ul>
+          <div class="chatbot-actions"><button class="details-link" data-project="chatbot">Project details</button><a class="external-link" href="https://github.com/yusufa-08/wvma-chatbot" target="_blank" rel="noopener">View source on GitHub</a></div>
+        </div>
+      </article>
       <article class="project" data-category="engineering ai">
         <div class="project-visual attention-visual"><div class="visual-label">Product concept</div><div class="attention-card"><div class="visual-title">Today's priorities</div><div class="priority-list"><div><i></i><span>Priority 1</span><span class="list-line"></span></div><div><i></i><span>Priority 2</span><span class="list-line"></span></div><div><i></i><span>Priority 3</span><span class="list-line"></span></div></div><div class="ask-bar">Ask a follow-up question</div></div></div>
         <div class="project-content"><div class="project-meta"><span class="topic">AI product development</span><span class="project-status">Current</span></div><h3>Attention Feed</h3><p class="project-name">Innowi × MTC Berkeley</p><p>I'm leading development of an agent-powered feed designed to surface three daily operational priorities for restaurant owners and support conversational follow-up actions.</p><ul class="tags"><li>AI agents</li><li>Product development</li></ul><button class="details-link" data-project="innowi">Project details</button></div>
       </article>
-      <article class="project" data-category="engineering ai">
-        <div class="project-visual chatbot-visual"><div class="visual-label">Conversation concept</div><div class="conversation"><div class="chat-bubble user">Where can I find community information?</div><div class="chat-bubble bot"><span class="chat-symbol">✳</span><div><strong>Community assistant</strong><div class="chat-lines"><i></i><i></i><i></i></div></div></div><div class="source-chip">Google Sheets + Gemini</div></div></div>
-        <div class="project-content"><div class="project-meta"><span class="topic">Personal project</span><span class="project-status">In progress</span></div><h3>Mosque Community Chatbot</h3><p>I'm building a Flask chatbot that connects community information in Google Sheets with Gemini, allowing users to ask open-ended questions about available information.</p><ul class="tags"><li>Python</li><li>Flask</li><li>Google Sheets API</li></ul><button class="details-link" data-project="chatbot">Project details</button></div>
-      </article>
+
       <article class="project" data-category="ai">
         <div class="project-visual churn-visual"><div class="visual-label">ML workflow illustration</div><div class="pipeline"><div><div class="pipeline-bars"><i></i><i></i><i></i><i></i></div><b>Prepare data</b></div><span class="pipeline-connector"></span><div><div class="pipeline-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div><b>Engineer features</b></div><span class="pipeline-connector"></span><div><div class="pipeline-dots"><i></i><i></i><i></i></div><b>Train & tune</b></div></div><div class="pipeline-caption">10,000 customer records</div></div>
         <div class="project-content"><div class="project-meta"><span class="topic">Machine learning</span><span>2026</span></div><h3>Customer Churn Prediction</h3><p>An end-to-end machine learning project using 10,000 customer records. I worked with data preprocessing, feature engineering, model training, and hyperparameter tuning.</p><ul class="tags"><li>Python</li><li>PyTorch</li><li>Pandas</li></ul><button class="details-link" data-project="churn">Project details</button></div>
@@ -120,7 +133,7 @@
         <p class="community-footer">Aug 2023 – Aug 2024</p>
       </aside>
     </div>
-    <div class="toolkit"><h3>Technical skills</h3><div class="toolkit-row"><div><span>Programming</span><p>Python · TypeScript · JavaScript · SQL · Gleam</p></div><div><span>Building software</span><p>Next.js · React · Flask · PostgreSQL · Git</p></div><div><span>AI & data</span><p>Gemini API · Pandas · NumPy · Matplotlib</p></div></div></div>
+    <div class="toolkit"><h3>Technical skills</h3><div class="toolkit-row"><div><span>Programming</span><p>Python · TypeScript · JavaScript · SQL · Gleam</p></div><div><span>Building software</span><p>Next.js · React · Flask · PostgreSQL · Redis · GitHub Actions</p></div><div><span>AI & data</span><p>Gemini API · RAG · PyTorch · Pandas · NumPy · Matplotlib</p></div></div></div>
   </section>
   <section class="contact-section" id="contact">
     <div class="wrap contact-grid"><div><h2>Contact</h2><p>I'm interested in software engineering, data science, and research opportunities. Contact me by email or connect on LinkedIn.</p></div><div class="contact-actions"><a class="btn primary" href="mailto:yusufaldimassi@berkeley.edu">Email me</a><a class="btn secondary" href="resume.html">View resume</a><a class="contact-email" href="mailto:yusufaldimassi@berkeley.edu">yusufaldimassi@berkeley.edu</a><button class="text-button" id="copy-email">Copy email</button><span role="status" id="copy-status" aria-live="polite"></span></div></div>
@@ -134,6 +147,6 @@
     <img id="photo-expanded" alt="">
   </div>
 </dialog>
-<script src="script.js?v=20261225-erate" defer></script>
+<script src="script.js?v=20261225-wvma" defer></script>
 </body>
 </html>

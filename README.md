@@ -7,7 +7,7 @@ Personal portfolio of Yusuf Aldimassi, a Data Science student at UC Berkeley and
 ## Selected work
 
 - **erate.fyi** — Full-stack deadline management, calendar subscription APIs, and search and filtering improvements for an E-Rate funding platform.
-- **Applied AI and data science** — Current AI product development, a community information chatbot, and a customer churn prediction project.
+- **Applied AI and data science** — Current AI product development, [WVMA Community Chatbot](https://github.com/yusufa-08/wvma-chatbot) (an independent RAG project with 176 passing automated tests), and a customer churn prediction project.
 - **Animator** — A UC Berkeley CS 61A project exploring interpreters and functional programming in Gleam.
 - **Community leadership** — Eagle Scout service project, including construction photos and project outcomes.
 
@@ -17,7 +17,7 @@ The portfolio is a static website built with HTML, CSS, and vanilla JavaScript a
 
 - Responsive layouts with persistent dark and light mode preferences.
 - Project filtering and same-page project details and photo viewers.
-- Embedded project demonstration video and a print-friendly résumé.
+- Actual WVMA chatbot screenshots with a same-page photo viewer, an embedded project demonstration video, and a print-friendly résumé.
 
 ## Repository structure
 
